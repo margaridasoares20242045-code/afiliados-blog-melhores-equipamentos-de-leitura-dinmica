@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "name": "Dispositivos de Leitura e E-readers",
+      "slug": "dispositivos-leitura-ereaders",
+      "description": "Descubra os melhores hardwares, e-readers e tablets otimizados para maximizar sua velocidade de leitura e retenção.",
+      "subcategories": [
+        {
+          "name": "Kindle e E-readers Dedicados",
+          "slug": "kindle-ereaders-dedicados",
+          "description": "Análises dos melhores leitores de livro digital para prática de leitura dinâmica.",
+          "articles": [
+            {
+              "title": "Guia Completo sobre Melhores Equipamentos de Leitura Dinâmica: Como Escolher o Melhor para Você",
+              "slug": "guia-completo"
+            }
+          ]
+        },
+        {
+          "name": "Tablets para Leitura",
+          "slug": "tablets-para-leitura",
+          "description": "Comparativo de tablets e dispositivos multimídia voltados para produtividade e leitura rápida.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Acessórios e Ergonomia",
+      "slug": "acessorios-ergonomia",
+      "description": "Melhore sua postura, iluminação e conforto visual para sessões prolongadas de leitura dinâmica.",
+      "subcategories": [
+        {
+          "name": "Iluminação para Leitura",
+          "slug": "iluminacao-para-leitura",
+          "description": "Luminárias e dispositivos de luz ideal para evitar fadiga ocular durante a leitura rápida.",
+          "articles": []
+        },
+        {
+          "name": "Suportes e Estantes",
+          "slug": "suportes-e-estantes",
+          "description": "Suportes ergonômicos para livros e e-readers que facilitam o campo de visão na leitura dinâmica.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Softwares e Aplicativos",
+      "slug": "softwares-e-aplicativos",
+      "description": "Ferramentas digitais, extensões e softwares que auxiliam no treinamento e prática da leitura dinâmica.",
+      "subcategories": [
+        {
+          "name": "Aplicativos de Treinamento",
+          "slug": "aplicativos-de-treinamento",
+          "description": "Softwares para expandir o campo visual e eliminar a subvocalização.",
+          "articles": []
+        },
+        {
+          "name": "Extensões de Navegador",
+          "slug": "extensoes-de-navegador",
+          "description": "Ferramentas de leitura em RSVP (Rapid Serial Visual Presentation) para a web.",
+          "articles": []
+        }
+      ]
+    }
+  ]
+}
